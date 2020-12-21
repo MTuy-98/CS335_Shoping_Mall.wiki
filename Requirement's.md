@@ -4,6 +4,8 @@
 3. The system should display product features e.g. price, category, seller.
 4. The system should allow users to see inventory of the products.
 5. The system should allow seller to add products.
+6.the system should allow generation of selling and buying reports.
+7.the system should be able to remove the goods which are sold and add the new ones which are added
 
 # The following is the list of non-functional requirement.
 1. Platform compatibility: the system should be able to run on iOS and android.
