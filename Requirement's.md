@@ -1,5 +1,15 @@
-# The following is the list of Functional requirements.
-1. The system should allow registration of a user accounts and shop owners account
-2. The system should allow registration of goods and products
+#  The following is the list of Functional requirements.
+1. The system should allow registration of a customer accounts and shop owners account.
+2. The system should allow registration of goods and products.
+3. The system should display product features e.g. price, category, seller.
+4. The system should allow users to see inventory of the products.
+5. The system should allow seller to add products.
 
+# The following is the list of non-functional requirement.
+1. Platform compatibility: the system should be able to run on iOS and android.
+2. maintainability: the system should be able to be maintained to correct defects and repair defaults.
+3. Usability: the system should be able to  provide a condition for its users to perform the tasks safely, effectively, and efficiently while enjoying the experience.
+4. Scalability: the system should be able to handle a growing amount of work by adding resources to the system.
+5. Reliability: the system should be able to function without failure.
+6. The system should have minimum response time.
 
